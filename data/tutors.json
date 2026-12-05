@@ -1,13 +1,5 @@
 [
   {
-    "name": "Aarav Marfatia",
-    "grade": "9th grade",
-    "subjects": ["Pre-Algebra", "Algebra 1", "Geometry", "Algebra 2", "Biology", "Chemistry"],
-    "achievements": "1430 on the PSAT 8/9, a 4.0 GPA, and A's in all classes.",
-    "bioFile": "data/bios/aarav-marfatia.txt",
-    "photo": "AM.webp"
-  },
-  {
     "name": "Adhidev Nithyanandan",
     "grade": "9th grade",
     "subjects": ["Pre-Algebra", "Algebra 1", "Geometry", "Algebra 2", "Biology", "Chemistry"],
@@ -16,20 +8,12 @@
     "photo": "AN.webp"
   },
   {
-    "name": "Karthik Ventrapragada",
+    "name": "Aarav Marfatia",
     "grade": "9th grade",
-    "subjects": ["Spanish 1", "Spanish 2", "Spanish 3", "Spanish 4"],
-    "achievements": "",
-    "bioFile": "data/bios/karthik-ventrapragada.txt",
-    "photo": ""
-  },
-  {
-    "name": "Ethan Torres",
-    "grade": "9th grade",
-    "subjects": ["Other subjects available on request"],
-    "achievements": "Member of the Math Team and Science Olympiad.",
-    "bioFile": "data/bios/ethan-torres.txt",
-    "photo": "ET.webp"
+    "subjects": ["Pre-Algebra", "Algebra 1", "Geometry", "Algebra 2", "Biology", "Chemistry"],
+    "achievements": "1430 on the PSAT 8/9, a 4.0 GPA, and A's in all classes.",
+    "bioFile": "data/bios/aarav-marfatia.txt",
+    "photo": "AM.webp"
   },
   {
     "name": "Mateus Aguiar",
@@ -40,11 +24,27 @@
     "photo": ""
   },
   {
+    "name": "Karthik Ventrapragada",
+    "grade": "9th grade",
+    "subjects": ["Spanish 1", "Spanish 2", "Spanish 3", "Spanish 4"],
+    "achievements": "",
+    "bioFile": "data/bios/karthik-ventrapragada.txt",
+    "photo": ""
+  },
+  {
     "name": "Ryan Tran",
     "grade": "9th grade",
     "subjects": ["Physical Science"],
     "achievements": "",
     "bioFile": "data/bios/ryan-tran.txt",
     "photo": ""
+  },
+  {
+    "name": "Ethan Torres",
+    "grade": "9th grade",
+    "subjects": ["Other subjects available on request"],
+    "achievements": "Member of the Math Team and Science Olympiad.",
+    "bioFile": "data/bios/ethan-torres.txt",
+    "photo": "ET.webp"
   }
 ]
